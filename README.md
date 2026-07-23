@@ -1,5 +1,4 @@
-Ripped from the "levels" in /assets
-#
+
 ```
 1-22 is main levels
 
