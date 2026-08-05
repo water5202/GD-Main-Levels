@@ -1,7 +1,9 @@
 ![complete](https://img.shields.io/badge/Levels-100%25-green)
-#
+# Heres a breif guide.
 ```
 1-22 is main levels
+
+2001-2010 is world levels
 
 3001 is challenge
 
