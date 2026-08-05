@@ -1,5 +1,5 @@
 ![complete](https://img.shields.io/badge/Levels-100%25-green)
-# Heres a breif guide.
+# Heres a brief guide.
 ```
 1-22 is main levels
 
