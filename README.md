@@ -1,4 +1,3 @@
-![complete](https://img.shields.io/badge/Levels-100%25-green)
 # Heres a brief guide.
 ```
 1-22 is main levels
@@ -13,3 +12,4 @@
 
 4001-4003 is subzero levels
 ```
+This repository is maintained and will be for future upcoming spinoffs (if there are any).
