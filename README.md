@@ -12,4 +12,4 @@
 
 4001-4003 is subzero levels
 ```
-This repository is maintained and will be for future upcoming spinoffs (if there are any).
+This repository is maintained and will be for future upcoming spinoffs.
